@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ParidadeMaui.ItemDetailsPage"
+             Title="Detalhes">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Image Source="{Binding ImagemItem}" 
+                   HeightRequest="200" 
+                   Aspect="AspectFit" />
+
+            <Label Text="{Binding NomeItem}" 
+                   FontSize="30" 
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center"/>
+
+            <Label Text="{Binding NomeCientifico}" 
+                   FontSize="18" 
+                   FontAttributes="Italic"
+                   HorizontalTextAlignment="Center"/>
+            
+            <Label Text="{Binding Descricao}"
+                   FontSize="16"
+                   HorizontalTextAlignment="Center"
+                   Margin="0, -15, 0, 0"/>
+
+            <BoxView HeightRequest="1" Color="LightGray" />
+
+            <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto, Auto, Auto">
+
+                <Label Grid.Row="0" Grid.Column="0" Text="Peso:" FontAttributes="Bold"/>
+                <Label Grid.Row="0" Grid.Column="1" Text="{Binding Peso}" />
+
+                <Label Grid.Row="1" Grid.Column="0" Text="Tamanho:" FontAttributes="Bold"/>
+                <Label Grid.Row="1" Grid.Column="1" Text="{Binding Tamanho}" />
+
+                <Label Grid.Row="2" Grid.Column="0" Text="Habitat:" FontAttributes="Bold"/>
+                <Label Grid.Row="2" Grid.Column="1" Text="{Binding Habitat}" />
+
+                <Label Grid.Row="3" Grid.Column="0" Text="Dieta:" FontAttributes="Bold"/>
+                <Label Grid.Row="3" Grid.Column="1" Text="{Binding Dieta}" />
+
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
